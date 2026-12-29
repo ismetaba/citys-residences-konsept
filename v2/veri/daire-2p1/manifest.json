@@ -1,0 +1,4662 @@
+{
+ "glb": "daire.glb",
+ "isik": {
+  "kodlama": {
+   "tur": "reinhard-karekok",
+   "formul": "e = doku.rgb (0-1, sRGB DEGIL); L = k * e*e / (1.0 - e*e); cikan isima = taban rengi * L (three.js: irradiance += PI * L)",
+   "k": {
+    "acik": 0.164322,
+    "kapali": 0.056564
+   },
+   "enbuyuk_e": 0.992
+  },
+  "haritalar": [
+   {
+    "acik": "lm0_acik.avif",
+    "kapali": "lm0_kapali.avif"
+   },
+   {
+    "acik": "lm1_acik.avif",
+    "kapali": "lm1_kapali.avif"
+   },
+   {
+    "acik": "lm2_acik.avif",
+    "kapali": "lm2_kapali.avif"
+   },
+   {
+    "acik": "lm3_acik.avif",
+    "kapali": "lm3_kapali.avif"
+   },
+   {
+    "acik": "lm4_acik.avif",
+    "kapali": "lm4_kapali.avif"
+   },
+   {
+    "acik": "lm5_acik.avif",
+    "kapali": "lm5_kapali.avif"
+   }
+  ],
+  "cozunurluk": 4096,
+  "ornek": 256,
+  "texel_metre": [
+   187.9,
+   205.4,
+   232.1,
+   208.7,
+   217.7,
+   239.0
+  ],
+  "sonda": [
+   8.0,
+   3.45,
+   1.5
+  ]
+ },
+ "gok": {
+  "tepe": [
+   0.055,
+   0.085,
+   0.155
+  ],
+  "ufuk": [
+   0.16,
+   0.2,
+   0.285
+  ],
+  "alt": [
+   0.055,
+   0.038,
+   0.024
+  ]
+ },
+ "pozlama": {
+  "acik": 2.2,
+  "kapali": 5.5
+ },
+ "isiklar": {
+  "ISIK_SPOT_giris_holu_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    5.8,
+    7.6,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_koridor_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    5.8,
+    6.3,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_koridor_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    5.8,
+    5.08,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_koridor_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    4.6,
+    5.08,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_koridor_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.55,
+    5.08,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_mutfak_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    7.75,
+    7.2,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_mutfak_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    8.6,
+    7.2,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_mutfak_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.45,
+    7.2,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_mutfak_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    8.1,
+    8.05,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_mutfak_5": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.4,
+    8.05,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_salon_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    6.93,
+    5.07,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    6.93,
+    3.4,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    6.93,
+    1.8,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    7.6,
+    4.185,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_5": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    8.57,
+    4.185,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_6": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.55,
+    4.185,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_7": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    10.2,
+    5.07,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_8": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    10.2,
+    2.57,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_9": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    7.6,
+    0.9,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_10": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    8.57,
+    0.9,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_11": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.55,
+    0.9,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_12": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    7.8,
+    5.96,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_salon_13": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.35,
+    5.96,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_yatak_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.75,
+    1.2,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_yatak_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.75,
+    2.6,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_yatak_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    6.3,
+    0.9,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_yatak_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    6.3,
+    2.5,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_yatak_5": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    4.05,
+    3.85,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    0.5,
+    1.02,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    0.5,
+    3.48,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.13,
+    1.4,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.13,
+    3.1,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_5": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    1.5,
+    5.0,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_yatak_6": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    2.5,
+    4.95,
+    2.638
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_banyo_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    0.75,
+    6.52,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_banyo_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    1.5,
+    6.6,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_banyo_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    1.5,
+    7.8,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_ebeveyn_banyo_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    2.52,
+    6.4,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_banyo_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.65,
+    6.4,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_banyo_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    3.65,
+    7.9,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_banyo_3": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    4.45,
+    6.42,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_banyo_4": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    2.64,
+    7.9,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_balkon_1": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    7.85,
+    -0.42,
+    2.788
+   ]
+  },
+  "ISIK_SPOT_balkon_2": {
+   "tur": "SPOT",
+   "guc": 62.0,
+   "renk": [
+    1.0,
+    0.72,
+    0.45
+   ],
+   "konum": [
+    9.6,
+    -0.42,
+    2.788
+   ]
+  },
+  "ISIK_LAMBA_komodin_1": {
+   "tur": "POINT",
+   "guc": 9.0,
+   "renk": [
+    1.0,
+    0.46,
+    0.16
+   ],
+   "konum": [
+    0.44,
+    3.6,
+    0.885
+   ]
+  },
+  "ISIK_LAMBA_komodin_2": {
+   "tur": "POINT",
+   "guc": 9.0,
+   "renk": [
+    1.0,
+    0.46,
+    0.16
+   ],
+   "konum": [
+    0.44,
+    1.04,
+    0.885
+   ]
+  },
+  "ISIK_LAMBA_komodin_3": {
+   "tur": "POINT",
+   "guc": 9.0,
+   "renk": [
+    1.0,
+    0.46,
+    0.16
+   ],
+   "konum": [
+    6.36,
+    0.55,
+    0.885
+   ]
+  }
+ },
+ "baslangic": {
+  "konum": [
+   5.495,
+   6.75,
+   1.62
+  ],
+  "yaw": -2.33
+ },
+ "carpisma": [
+  [
+   0.0,
+   0.0,
+   0.25,
+   9.03
+  ],
+  [
+   0.25,
+   0.0,
+   3.38,
+   0.25
+  ],
+  [
+   3.38,
+   0.0,
+   6.55,
+   0.25
+  ],
+  [
+   6.55,
+   0.0,
+   6.97,
+   0.46
+  ],
+  [
+   9.82,
+   0.0,
+   10.02,
+   0.46
+  ],
+  [
+   10.02,
+   0.0,
+   10.86,
+   1.23
+  ],
+  [
+   10.61,
+   1.23,
+   10.86,
+   9.03
+  ],
+  [
+   6.55,
+   8.78,
+   10.61,
+   9.03
+  ],
+  [
+   5.04,
+   8.22,
+   5.25,
+   8.47
+  ],
+  [
+   6.25,
+   8.22,
+   6.55,
+   8.47
+  ],
+  [
+   2.19,
+   8.7,
+   4.135,
+   9.03
+  ],
+  [
+   0.25,
+   8.56,
+   2.19,
+   9.03
+  ],
+  [
+   4.135,
+   7.92,
+   5.04,
+   9.03
+  ],
+  [
+   6.55,
+   7.86,
+   7.3,
+   8.78
+  ],
+  [
+   4.92,
+   5.66,
+   5.04,
+   7.92
+  ],
+  [
+   6.55,
+   6.2,
+   6.67,
+   7.86
+  ],
+  [
+   0.25,
+   5.66,
+   1.065,
+   5.78
+  ],
+  [
+   1.965,
+   5.66,
+   3.29,
+   5.78
+  ],
+  [
+   4.19,
+   5.66,
+   4.92,
+   5.78
+  ],
+  [
+   2.07,
+   7.0,
+   2.19,
+   8.56
+  ],
+  [
+   2.19,
+   7.0,
+   3.08,
+   7.12
+  ],
+  [
+   2.96,
+   5.78,
+   3.08,
+   7.0
+  ],
+  [
+   2.96,
+   4.38,
+   3.08,
+   4.63
+  ],
+  [
+   2.96,
+   5.53,
+   3.08,
+   5.66
+  ],
+  [
+   3.08,
+   4.38,
+   3.6,
+   4.5
+  ],
+  [
+   4.5,
+   4.38,
+   4.73,
+   4.5
+  ],
+  [
+   3.38,
+   0.25,
+   3.5,
+   4.38
+  ],
+  [
+   4.61,
+   3.73,
+   4.73,
+   4.38
+  ],
+  [
+   4.73,
+   3.73,
+   6.55,
+   3.85
+  ],
+  [
+   6.55,
+   0.46,
+   6.67,
+   4.5
+  ],
+  [
+   6.67,
+   6.17,
+   7.54,
+   6.2299999999999995
+  ],
+  [
+   9.58,
+   6.17,
+   10.61,
+   6.2299999999999995
+  ],
+  [
+   6.930000000000001,
+   -1.1300000000000001,
+   7.03,
+   0.0
+  ],
+  [
+   6.930000000000001,
+   -1.1300000000000001,
+   10.87,
+   -1.03
+  ],
+  [
+   10.77,
+   -1.1300000000000001,
+   10.87,
+   0.0
+  ],
+  [
+   6.97,
+   0.21,
+   7.0249999999999995,
+   0.46
+  ],
+  [
+   8.4,
+   0.31,
+   9.82,
+   0.38
+  ],
+  [
+   9.413,
+   1.565,
+   10.312,
+   3.735
+  ],
+  [
+   7.985,
+   2.315,
+   8.815,
+   2.755
+  ],
+  [
+   8.065,
+   2.205,
+   8.745,
+   2.225
+  ],
+  [
+   8.065,
+   2.875,
+   8.745,
+   2.915
+  ],
+  [
+   8.145,
+   2.125,
+   8.585,
+   2.145
+  ],
+  [
+   8.145,
+   3.0,
+   8.585,
+   3.02
+  ],
+  [
+   8.195,
+   0.941,
+   8.945,
+   1.62
+  ],
+  [
+   9.597,
+   1.105,
+   9.943,
+   1.385
+  ],
+  [
+   9.677,
+   0.995,
+   9.877,
+   1.015
+  ],
+  [
+   9.677,
+   1.449,
+   9.877,
+   1.469
+  ],
+  [
+   9.757,
+   0.835,
+   9.797,
+   0.855
+  ],
+  [
+   6.73,
+   1.87,
+   6.99,
+   3.37
+  ],
+  [
+   8.41,
+   4.72,
+   9.89,
+   5.16
+  ],
+  [
+   8.49,
+   4.61,
+   9.81,
+   4.63
+  ],
+  [
+   8.57,
+   5.25,
+   9.73,
+   5.27
+  ],
+  [
+   8.65,
+   4.53,
+   9.65,
+   4.55
+  ],
+  [
+   8.73,
+   5.32,
+   9.57,
+   5.34
+  ],
+  [
+   8.643,
+   5.318,
+   8.978,
+   5.74
+  ],
+  [
+   9.343,
+   5.318,
+   9.678,
+   5.74
+  ],
+  [
+   8.643,
+   4.12,
+   8.978,
+   4.542
+  ],
+  [
+   9.343,
+   4.12,
+   9.678,
+   4.542
+  ],
+  [
+   7.96,
+   4.762,
+   8.383,
+   5.097
+  ],
+  [
+   9.918,
+   4.762,
+   10.34,
+   5.097
+  ],
+  [
+   6.73,
+   3.65,
+   6.962,
+   4.41
+  ],
+  [
+   6.742,
+   0.792,
+   7.26,
+   1.072
+  ],
+  [
+   6.822,
+   0.682,
+   7.102,
+   0.702
+  ],
+  [
+   6.822,
+   1.162,
+   7.26,
+   1.182
+  ],
+  [
+   6.902,
+   1.227,
+   7.182,
+   1.247
+  ],
+  [
+   7.36,
+   8.16,
+   10.55,
+   8.72
+  ],
+  [
+   10.0,
+   6.32,
+   10.55,
+   8.04
+  ],
+  [
+   6.74,
+   6.325,
+   7.32,
+   7.785
+  ],
+  [
+   0.31,
+   1.302,
+   2.43,
+   3.182
+  ],
+  [
+   1.03,
+   1.192,
+   1.15,
+   1.212
+  ],
+  [
+   1.03,
+   3.272,
+   2.43,
+   3.292
+  ],
+  [
+   1.83,
+   1.192,
+   2.19,
+   1.212
+  ],
+  [
+   2.39,
+   1.192,
+   2.445,
+   1.212
+  ],
+  [
+   2.39,
+   3.32,
+   2.43,
+   3.34
+  ],
+  [
+   2.488,
+   3.062,
+   2.508,
+   3.182
+  ],
+  [
+   0.32,
+   3.34,
+   0.68,
+   3.72
+  ],
+  [
+   0.731,
+   3.5,
+   0.751,
+   3.54
+  ],
+  [
+   0.32,
+   0.78,
+   0.68,
+   1.16
+  ],
+  [
+   0.731,
+   0.94,
+   0.751,
+   0.98
+  ],
+  [
+   3.14,
+   1.34,
+   3.32,
+   3.16
+  ],
+  [
+   0.31,
+   4.08,
+   0.807,
+   5.6
+  ],
+  [
+   0.94,
+   4.08,
+   2.01,
+   4.597
+  ],
+  [
+   4.33,
+   0.978,
+   6.49,
+   1.098
+  ],
+  [
+   4.33,
+   2.418,
+   6.49,
+   2.458
+  ],
+  [
+   4.41,
+   0.868,
+   5.81,
+   0.888
+  ],
+  [
+   4.41,
+   1.218,
+   6.49,
+   2.298
+  ],
+  [
+   4.41,
+   2.539,
+   4.53,
+   2.559
+  ],
+  [
+   5.05,
+   2.539,
+   5.09,
+   2.559
+  ],
+  [
+   5.61,
+   2.539,
+   5.81,
+   2.559
+  ],
+  [
+   6.118,
+   0.45,
+   6.48,
+   0.787
+  ],
+  [
+   3.56,
+   0.81,
+   3.74,
+   2.63
+  ],
+  [
+   4.77,
+   3.153,
+   6.49,
+   3.67
+  ],
+  [
+   4.79,
+   3.92,
+   6.49,
+   4.437
+  ],
+  [
+   0.284,
+   6.065,
+   0.804,
+   6.975
+  ],
+  [
+   0.859,
+   6.465,
+   0.879,
+   6.585
+  ],
+  [
+   1.31,
+   8.117,
+   1.49,
+   8.477
+  ],
+  [
+   1.33,
+   8.077,
+   1.47,
+   8.117
+  ],
+  [
+   0.315,
+   7.955,
+   0.675,
+   8.285
+  ],
+  [
+   2.111,
+   6.4,
+   2.131,
+   6.94
+  ],
+  [
+   2.781,
+   5.84,
+   2.9,
+   5.88
+  ],
+  [
+   2.861,
+   5.97,
+   2.9,
+   5.99
+  ],
+  [
+   2.861,
+   6.48,
+   2.9,
+   6.6
+  ],
+  [
+   2.911,
+   6.72,
+   2.931,
+   6.76
+  ],
+  [
+   4.376,
+   5.965,
+   4.886,
+   6.875
+  ],
+  [
+   3.54,
+   8.257,
+   3.72,
+   8.617
+  ],
+  [
+   3.56,
+   8.217,
+   3.7,
+   8.257
+  ],
+  [
+   4.33,
+   7.28,
+   4.85,
+   7.76
+  ],
+  [
+   2.22,
+   7.42,
+   2.24,
+   7.62
+  ],
+  [
+   2.25,
+   8.54,
+   2.29,
+   8.64
+  ],
+  [
+   2.3,
+   7.5,
+   2.32,
+   7.62
+  ],
+  [
+   2.38,
+   8.62,
+   2.4,
+   8.64
+  ],
+  [
+   3.02,
+   7.18,
+   3.04,
+   7.94
+  ],
+  [
+   9.805,
+   -0.52,
+   10.085,
+   -0.24
+  ],
+  [
+   9.885,
+   -0.17,
+   10.085,
+   -0.15
+  ],
+  [
+   10.155,
+   -0.44,
+   10.175,
+   -0.24
+  ],
+  [
+   9.234,
+   -0.547,
+   9.666,
+   -0.107
+  ],
+  [
+   9.394,
+   -0.055,
+   9.514,
+   -0.035
+  ],
+  [
+   10.254,
+   -0.547,
+   10.686,
+   -0.107
+  ],
+  [
+   10.414,
+   -0.055,
+   10.534,
+   -0.035
+  ],
+  [
+   7.16,
+   -0.89,
+   7.36,
+   -0.69
+  ],
+  [
+   10.44,
+   -0.89,
+   10.64,
+   -0.69
+  ],
+  [
+   5.186,
+   5.944,
+   5.341,
+   6.144
+  ],
+  [
+   3.026,
+   0.659,
+   3.146,
+   0.859
+  ],
+  [
+   3.236,
+   0.739,
+   3.256,
+   0.859
+  ],
+  [
+   9.25,
+   1.01,
+   9.53,
+   1.29
+  ],
+  [
+   9.33,
+   1.35,
+   9.45,
+   1.37
+  ],
+  [
+   9.59,
+   1.09,
+   9.61,
+   1.21
+  ],
+  [
+   9.334,
+   1.111,
+   9.454,
+   1.207
+  ],
+  [
+   3.12,
+   1.458,
+   3.316,
+   1.587
+  ],
+  [
+   3.205,
+   2.995,
+   3.245,
+   3.045
+  ],
+  [
+   3.3,
+   2.995,
+   3.32,
+   3.035
+  ],
+  [
+   3.555,
+   2.376,
+   3.755,
+   2.514
+  ],
+  [
+   3.584,
+   0.931,
+   3.704,
+   1.027
+  ]
+ ],
+ "odalar": [
+  {
+   "ad": "giris_holu",
+   "etiket": "Giriş holü",
+   "m2": 2.51,
+   "m2_model": 2.6,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     5.04,
+     6.5
+    ],
+    [
+     6.55,
+     6.5
+    ],
+    [
+     6.55,
+     8.22
+    ],
+    [
+     5.04,
+     8.22
+    ]
+   ]
+  },
+  {
+   "ad": "mutfak",
+   "etiket": "Mutfak",
+   "m2": 9.05,
+   "m2_model": 9.47,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     6.67,
+     6.23
+    ],
+    [
+     10.61,
+     6.23
+    ],
+    [
+     10.61,
+     8.78
+    ],
+    [
+     7.3,
+     8.78
+    ],
+    [
+     7.3,
+     7.86
+    ],
+    [
+     6.67,
+     7.86
+    ]
+   ]
+  },
+  {
+   "ad": "salon",
+   "etiket": "Salon",
+   "m2": 21.33,
+   "m2_model": 22.16,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     6.67,
+     0.46
+    ],
+    [
+     10.02,
+     0.46
+    ],
+    [
+     10.02,
+     1.23
+    ],
+    [
+     10.61,
+     1.23
+    ],
+    [
+     10.61,
+     6.2
+    ],
+    [
+     6.67,
+     6.2
+    ]
+   ]
+  },
+  {
+   "ad": "yatak",
+   "etiket": "Yatak odası",
+   "m2": 10.93,
+   "m2_model": 11.34,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     3.5,
+     0.25
+    ],
+    [
+     6.55,
+     0.25
+    ],
+    [
+     6.55,
+     3.73
+    ],
+    [
+     4.61,
+     3.73
+    ],
+    [
+     4.61,
+     4.38
+    ],
+    [
+     3.5,
+     4.38
+    ]
+   ]
+  },
+  {
+   "ad": "ebeveyn_yatak",
+   "etiket": "Ebeveyn yatak odası",
+   "m2": 15.93,
+   "m2_model": 16.4,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     0.25,
+     0.25
+    ],
+    [
+     3.38,
+     0.25
+    ],
+    [
+     3.38,
+     4.38
+    ],
+    [
+     2.96,
+     4.38
+    ],
+    [
+     2.96,
+     5.66
+    ],
+    [
+     0.25,
+     5.66
+    ]
+   ]
+  },
+  {
+   "ad": "ebeveyn_banyo",
+   "etiket": "Ebeveyn banyosu",
+   "m2": 6.34,
+   "m2_model": 6.15,
+   "zemin": "tas_gri",
+   "cokgen": [
+    [
+     0.25,
+     5.78
+    ],
+    [
+     2.96,
+     5.78
+    ],
+    [
+     2.96,
+     7.0
+    ],
+    [
+     2.07,
+     7.0
+    ],
+    [
+     2.07,
+     8.56
+    ],
+    [
+     0.25,
+     8.56
+    ]
+   ]
+  },
+  {
+   "ad": "banyo",
+   "etiket": "Banyo",
+   "m2": 6.41,
+   "m2_model": 6.17,
+   "zemin": "tas_gri",
+   "cokgen": [
+    [
+     3.08,
+     5.78
+    ],
+    [
+     4.92,
+     5.78
+    ],
+    [
+     4.92,
+     7.92
+    ],
+    [
+     4.135,
+     7.92
+    ],
+    [
+     4.135,
+     8.7
+    ],
+    [
+     2.19,
+     8.7
+    ],
+    [
+     2.19,
+     7.12
+    ],
+    [
+     3.08,
+     7.12
+    ]
+   ]
+  },
+  {
+   "ad": "koridor",
+   "etiket": "Koridor",
+   "m2": 6.26,
+   "m2_model": 6.48,
+   "zemin": "parke",
+   "cokgen": [
+    [
+     3.08,
+     4.5
+    ],
+    [
+     4.73,
+     4.5
+    ],
+    [
+     4.73,
+     3.85
+    ],
+    [
+     6.55,
+     3.85
+    ],
+    [
+     6.55,
+     6.5
+    ],
+    [
+     5.04,
+     6.5
+    ],
+    [
+     5.04,
+     5.66
+    ],
+    [
+     3.08,
+     5.66
+    ]
+   ]
+  },
+  {
+   "ad": "balkon",
+   "etiket": "Balkon",
+   "m2": 4.43,
+   "m2_model": 4.44,
+   "zemin": "balkon_ahsap",
+   "cokgen": [
+    [
+     7.03,
+     -1.03
+    ],
+    [
+     10.77,
+     -1.03
+    ],
+    [
+     10.77,
+     0.0
+    ],
+    [
+     9.82,
+     0.0
+    ],
+    [
+     9.82,
+     0.21
+    ],
+    [
+     7.03,
+     0.21
+    ]
+   ]
+  }
+ ],
+ "etkilesimler": [
+  {
+   "kimlik": "tv",
+   "tip": "ekran",
+   "dugum": "EKRAN_tv",
+   "etiket": {
+    "tr": "Ekranı aç"
+   }
+  },
+  {
+   "kimlik": "tv_001",
+   "tip": "ekran",
+   "dugum": "EKRAN_tv_001",
+   "etiket": {
+    "tr": "Ekranı aç"
+   }
+  },
+  {
+   "kimlik": "tv_002",
+   "tip": "ekran",
+   "dugum": "EKRAN_tv_002",
+   "etiket": {
+    "tr": "Ekranı aç"
+   }
+  },
+  {
+   "kimlik": "anahtar_salon",
+   "tip": "isik",
+   "dugum": "E_anahtar_salon",
+   "etiket": {
+    "tr": "Işıkları kapat"
+   }
+  },
+  {
+   "kimlik": "bulasik_kapak",
+   "tip": "kapi",
+   "dugum": "E_bulasik_kapak",
+   "etiket": {
+    "tr": "Bulaşık makinesini aç"
+   },
+   "aci": 85.0,
+   "eksen": "x",
+   "gecis": false
+  },
+  {
+   "kimlik": "cekmece_gardirop_1_3a",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_1_3a",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_gardirop_1_3b",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_1_3b",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_gardirop_3_4a",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_3_4a",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.0,
+    -0.34,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_gardirop_3_4b",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_3_4b",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.0,
+    -0.34,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_gardirop_4_3a",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_4_3a",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.0,
+    0.34,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_gardirop_4_3b",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_gardirop_4_3b",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.0,
+    0.34,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_kol_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_kol_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.42,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_kol_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_kol_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.42,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_kol_3",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_kol_3",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.42,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_1_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_1_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_1_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_1_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_2_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_2_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_2_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_2_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_3_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_3_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_komodin_3_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_komodin_3_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.2925,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_lavabo_1_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_lavabo_1_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_lavabo_1_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_lavabo_1_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_lavabo_2_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_lavabo_2_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_lavabo_2_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_lavabo_2_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.34,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_mutfak_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_mutfak_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.0,
+    -0.29,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_mutfak_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_mutfak_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.0,
+    -0.29,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_mutfak_3",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_mutfak_3",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.0,
+    -0.29,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_1",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_1",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_1_001",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_1_001",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_1_002",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_1_002",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_2",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_2",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_2_001",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_2_001",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    -0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "cekmece_tv_2_002",
+   "tip": "cekmece",
+   "dugum": "E_cekmece_tv_2_002",
+   "etiket": {
+    "tr": "Çekmeceyi aç"
+   },
+   "kayma": [
+    0.28,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "dolap_boy_ust",
+   "tip": "kapi",
+   "dugum": "E_dolap_boy_ust",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_buzdolabi",
+   "tip": "kapi",
+   "dugum": "E_dolap_buzdolabi",
+   "etiket": {
+    "tr": "Buzdolabını aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_dondurucu",
+   "tip": "kapi",
+   "dugum": "E_dolap_dondurucu",
+   "etiket": {
+    "tr": "Dondurucuyu aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_eviye_sag",
+   "tip": "kapi",
+   "dugum": "E_dolap_eviye_sag",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_eviye_sol",
+   "tip": "kapi",
+   "dugum": "E_dolap_eviye_sol",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_kiler",
+   "tip": "kapi",
+   "dugum": "E_dolap_kiler",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_kiler_ust",
+   "tip": "kapi",
+   "dugum": "E_dolap_kiler_ust",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_kitaplik_1",
+   "tip": "kapi",
+   "dugum": "E_dolap_kitaplik_1",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_kol_1",
+   "tip": "kapi",
+   "dugum": "E_dolap_kol_1",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -84.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sag",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sag",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sag_001",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sag_001",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sag_002",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sag_002",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sol",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sol",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sol_001",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sol_001",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_tv_sol_002",
+   "tip": "kapi",
+   "dugum": "E_dolap_tv_sol_002",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_1",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_1",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_2",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_2",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_3",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_3",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_4",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_4",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_5",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_5",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_6",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_6",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 84.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_kol_1",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_kol_1",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -84.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_kol_2",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_kol_2",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 86.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "dolap_ust_kol_3",
+   "tip": "kapi",
+   "dugum": "E_dolap_ust_kol_3",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": 84.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "firin_kapak",
+   "tip": "kapi",
+   "dugum": "E_firin_kapak",
+   "etiket": {
+    "tr": "Fırını aç"
+   },
+   "aci": 88.0,
+   "eksen": "x",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_banyo_dolabi_1_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_banyo_dolabi_1_1",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_banyo_dolabi_1_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_banyo_dolabi_1_2",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_camasir_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_camasir_1",
+   "etiket": {
+    "tr": "Kapağı aç"
+   },
+   "aci": -98.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_dus_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_dus_1",
+   "etiket": {
+    "tr": "Duş kapısını aç"
+   },
+   "gecis": true,
+   "kayma": [
+    0.0,
+    0.533,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "kapak_dus_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_dus_2",
+   "etiket": {
+    "tr": "Duş kapısını aç"
+   },
+   "gecis": true,
+   "kayma": [
+    0.0,
+    -0.665,
+    0.0
+   ]
+  },
+  {
+   "kimlik": "kapak_gardirop_1_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_1_2",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_2_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_2_1",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_2_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_2_2",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_3_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_3_1",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_3_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_3_2",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_3_3",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_3_3",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_4_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_4_1",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": -88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_gardirop_4_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_gardirop_4_2",
+   "etiket": {
+    "tr": "Dolabı aç"
+   },
+   "aci": 88.0,
+   "eksen": "z",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_klozet_1",
+   "tip": "kapi",
+   "dugum": "E_kapak_klozet_1",
+   "etiket": {
+    "tr": "Kapağı kaldır"
+   },
+   "aci": -92.0,
+   "eksen": "x",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapak_klozet_2",
+   "tip": "kapi",
+   "dugum": "E_kapak_klozet_2",
+   "etiket": {
+    "tr": "Kapağı kaldır"
+   },
+   "aci": -92.0,
+   "eksen": "x",
+   "gecis": false
+  },
+  {
+   "kimlik": "kapi_balkon",
+   "tip": "kapi",
+   "dugum": "E_kapi_balkon",
+   "etiket": {
+    "tr": "Balkon kapısını aç"
+   },
+   "kayma": [
+    1.29,
+    0,
+    0
+   ],
+   "gecis": true,
+   "baslangicta_acik": false
+  },
+  {
+   "kimlik": "kapi_banyo",
+   "tip": "kapi",
+   "dugum": "E_kapi_banyo",
+   "etiket": {
+    "tr": "Kapıyı aç"
+   },
+   "aci": 88.0
+  },
+  {
+   "kimlik": "kapi_ebeveyn_banyo",
+   "tip": "kapi",
+   "dugum": "E_kapi_ebeveyn_banyo",
+   "etiket": {
+    "tr": "Kapıyı aç"
+   },
+   "aci": -88.0
+  },
+  {
+   "kimlik": "kapi_ebeveyn_yatak",
+   "tip": "kapi",
+   "dugum": "E_kapi_ebeveyn_yatak",
+   "etiket": {
+    "tr": "Kapıyı aç"
+   },
+   "aci": -88.0
+  },
+  {
+   "kimlik": "kapi_giris",
+   "tip": "kapi",
+   "dugum": "E_kapi_giris",
+   "etiket": {
+    "tr": "Dışarı çık"
+   },
+   "aci": -88.0,
+   "cikis": true
+  },
+  {
+   "kimlik": "kapi_mutfak_sag",
+   "tip": "kapi",
+   "dugum": "E_kapi_mutfak_sag",
+   "etiket": {
+    "tr": [
+     "Cam kapıyı kapat",
+     "Cam kapıyı aç"
+    ]
+   },
+   "kayma": [
+    -0.98,
+    0,
+    0
+   ],
+   "gecis": true,
+   "baslangicta_acik": true
+  },
+  {
+   "kimlik": "kapi_mutfak_sol",
+   "tip": "kapi",
+   "dugum": "E_kapi_mutfak_sol",
+   "etiket": {
+    "tr": [
+     "Cam kapıyı kapat",
+     "Cam kapıyı aç"
+    ]
+   },
+   "kayma": [
+    0.87,
+    0,
+    0
+   ],
+   "gecis": true,
+   "baslangicta_acik": true
+  },
+  {
+   "kimlik": "kapi_yatak",
+   "tip": "kapi",
+   "dugum": "E_kapi_yatak",
+   "etiket": {
+    "tr": "Kapıyı aç"
+   },
+   "aci": -88.0
+  },
+  {
+   "kimlik": "musluk_dus_1",
+   "tip": "musluk",
+   "dugum": "E_musluk_dus_1",
+   "etiket": {
+    "tr": "Duşu aç"
+   },
+   "aci": -70.0,
+   "eksen": "x",
+   "su": [
+    2.575,
+    6.62,
+    2.022
+   ],
+   "boy": 1.977
+  },
+  {
+   "kimlik": "musluk_dus_2",
+   "tip": "musluk",
+   "dugum": "E_musluk_dus_2",
+   "etiket": {
+    "tr": "Duşu aç"
+   },
+   "aci": -70.0,
+   "eksen": "x",
+   "su": [
+    2.575,
+    7.5,
+    2.022
+   ],
+   "boy": 1.977
+  },
+  {
+   "kimlik": "musluk_lavabo_1",
+   "tip": "musluk",
+   "dugum": "E_musluk_lavabo_1",
+   "etiket": {
+    "tr": "Musluğu aç"
+   },
+   "aci": -22.0,
+   "eksen": "x",
+   "su": [
+    0.504,
+    6.52,
+    1.026
+   ],
+   "boy": 0.161
+  },
+  {
+   "kimlik": "musluk_lavabo_2",
+   "tip": "musluk",
+   "dugum": "E_musluk_lavabo_2",
+   "etiket": {
+    "tr": "Musluğu aç"
+   },
+   "aci": -22.0,
+   "eksen": "x",
+   "su": [
+    4.676,
+    6.42,
+    1.026
+   ],
+   "boy": 0.161
+  },
+  {
+   "kimlik": "musluk_mutfak",
+   "tip": "musluk",
+   "dugum": "E_musluk_mutfak",
+   "etiket": {
+    "tr": "Musluğu aç"
+   },
+   "aci": -38.0,
+   "eksen": "x",
+   "su": [
+    8.318,
+    8.507,
+    1.127
+   ],
+   "boy": 0.4
+  },
+  {
+   "kimlik": "otur_balkon_1",
+   "tip": "otur",
+   "dugum": "E_otur_balkon_1",
+   "etiket": {
+    "tr": "Otur"
+   },
+   "oturma": {
+    "konum": [
+     9.45,
+     -0.36,
+     1.28
+    ],
+    "yaw": -3.1416,
+    "egim": 0.05
+   },
+   "kutu": [
+    9.17,
+    -0.64,
+    -0.02,
+    9.73,
+    -0.04,
+    0.76
+   ]
+  },
+  {
+   "kimlik": "otur_balkon_2",
+   "tip": "otur",
+   "dugum": "E_otur_balkon_2",
+   "etiket": {
+    "tr": "Otur"
+   },
+   "oturma": {
+    "konum": [
+     10.47,
+     -0.36,
+     1.28
+    ],
+    "yaw": -3.1416,
+    "egim": 0.05
+   },
+   "kutu": [
+    10.19,
+    -0.64,
+    -0.02,
+    10.75,
+    -0.04,
+    0.76
+   ]
+  },
+  {
+   "kimlik": "otur_berjer",
+   "tip": "otur",
+   "dugum": "E_otur_berjer",
+   "etiket": {
+    "tr": "Berjere otur"
+   },
+   "oturma": {
+    "konum": [
+     8.57,
+     1.3,
+     1.12
+    ],
+    "yaw": 0.0
+   },
+   "kutu": [
+    8.27,
+    1.0,
+    0.01,
+    8.87,
+    1.6,
+    0.86
+   ]
+  },
+  {
+   "kimlik": "otur_koltuk",
+   "tip": "otur",
+   "dugum": "E_otur_koltuk",
+   "etiket": {
+    "tr": "Koltuğa otur"
+   },
+   "oturma": {
+    "konum": [
+     9.704,
+     3.2967,
+     1.12
+    ],
+    "yaw": 1.5708
+   },
+   "kutu": [
+    9.404,
+    2.9967,
+    0.0,
+    10.004,
+    3.5967,
+    0.842
+   ]
+  },
+  {
+   "kimlik": "otur_koltuk_2",
+   "tip": "otur",
+   "dugum": "E_otur_koltuk_2",
+   "etiket": {
+    "tr": "Koltuğa otur"
+   },
+   "oturma": {
+    "konum": [
+     9.704,
+     2.65,
+     1.12
+    ],
+    "yaw": 1.5708
+   },
+   "kutu": [
+    9.404,
+    2.35,
+    0.0,
+    10.004,
+    2.95,
+    0.842
+   ]
+  },
+  {
+   "kimlik": "otur_koltuk_3",
+   "tip": "otur",
+   "dugum": "E_otur_koltuk_3",
+   "etiket": {
+    "tr": "Koltuğa otur"
+   },
+   "oturma": {
+    "konum": [
+     9.704,
+     2.0033,
+     1.12
+    ],
+    "yaw": 1.5708
+   },
+   "kutu": [
+    9.404,
+    1.7033,
+    0.0,
+    10.004,
+    2.3033,
+    0.842
+   ]
+  },
+  {
+   "kimlik": "otur_yemek",
+   "tip": "otur",
+   "dugum": "E_otur_yemek",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     8.81,
+     5.48,
+     1.12
+    ],
+    "yaw": -3.1416
+   },
+   "kutu": [
+    8.51,
+    5.18,
+    0.005,
+    9.11,
+    5.78,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "otur_yemek_001",
+   "tip": "otur",
+   "dugum": "E_otur_yemek_001",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     9.51,
+     5.48,
+     1.12
+    ],
+    "yaw": -3.1416
+   },
+   "kutu": [
+    9.21,
+    5.18,
+    0.005,
+    9.81,
+    5.78,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "otur_yemek_002",
+   "tip": "otur",
+   "dugum": "E_otur_yemek_002",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     8.81,
+     4.38,
+     1.12
+    ],
+    "yaw": 0.0
+   },
+   "kutu": [
+    8.51,
+    4.08,
+    0.005,
+    9.11,
+    4.68,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "otur_yemek_003",
+   "tip": "otur",
+   "dugum": "E_otur_yemek_003",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     9.51,
+     4.38,
+     1.12
+    ],
+    "yaw": 0.0
+   },
+   "kutu": [
+    9.21,
+    4.08,
+    0.005,
+    9.81,
+    4.68,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "otur_yemek_004",
+   "tip": "otur",
+   "dugum": "E_otur_yemek_004",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     8.22,
+     4.93,
+     1.12
+    ],
+    "yaw": -1.5708
+   },
+   "kutu": [
+    7.92,
+    4.63,
+    0.005,
+    8.52,
+    5.23,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "otur_yemek_005",
+   "tip": "otur",
+   "dugum": "E_otur_yemek_005",
+   "etiket": {
+    "tr": "Sandalyeye otur"
+   },
+   "oturma": {
+    "konum": [
+     10.08,
+     4.93,
+     1.12
+    ],
+    "yaw": 1.5708
+   },
+   "kutu": [
+    9.78,
+    4.63,
+    0.005,
+    10.38,
+    5.23,
+    0.855
+   ]
+  },
+  {
+   "kimlik": "uzan_yatak_cift_1",
+   "tip": "otur",
+   "dugum": "E_uzan_yatak_cift_1",
+   "etiket": {
+    "tr": "Yatağa uzan"
+   },
+   "oturma": {
+    "konum": [
+     0.78,
+     1.809,
+     1.04
+    ],
+    "yaw": -1.5708
+   },
+   "uzan": true,
+   "kutu": [
+    0.38,
+    1.35,
+    0.3,
+    2.37,
+    3.15,
+    0.99
+   ]
+  },
+  {
+   "kimlik": "uzan_yatak_tek_1",
+   "tip": "otur",
+   "dugum": "E_uzan_yatak_tek_1",
+   "etiket": {
+    "tr": "Yatağa uzan"
+   },
+   "oturma": {
+    "konum": [
+     6.04,
+     1.71,
+     1.04
+    ],
+    "yaw": 1.5708
+   },
+   "uzan": true,
+   "kutu": [
+    4.43,
+    1.01,
+    0.3,
+    6.44,
+    2.41,
+    0.99
+   ]
+  },
+  {
+   "kimlik": "LAMBA_ayakli",
+   "tip": "isik",
+   "dugum": "ISIK_LAMBA_ayakli",
+   "etiket": {
+    "tr": "Işıkları kapat"
+   },
+   "kutu": [
+    9.51,
+    0.98,
+    1.135,
+    10.03,
+    1.5,
+    1.585
+   ]
+  },
+  {
+   "kimlik": "SARKIT_1",
+   "tip": "isik",
+   "dugum": "ISIK_SARKIT_1",
+   "etiket": {
+    "tr": "Işıkları kapat"
+   },
+   "kutu": [
+    8.54,
+    4.8,
+    1.59,
+    8.8,
+    5.06,
+    1.92
+   ]
+  },
+  {
+   "kimlik": "SARKIT_2",
+   "tip": "isik",
+   "dugum": "ISIK_SARKIT_2",
+   "etiket": {
+    "tr": "Işıkları kapat"
+   },
+   "kutu": [
+    9.02,
+    4.8,
+    1.59,
+    9.28,
+    5.06,
+    1.92
+   ]
+  },
+  {
+   "kimlik": "SARKIT_3",
+   "tip": "isik",
+   "dugum": "ISIK_SARKIT_3",
+   "etiket": {
+    "tr": "Işıkları kapat"
+   },
+   "kutu": [
+    9.5,
+    4.8,
+    1.59,
+    9.76,
+    5.06,
+    1.92
+   ]
+  },
+  {
+   "kimlik": "perde_balkon",
+   "tip": "perde",
+   "dugum": [
+    "PERDE_balkon_tul_1",
+    "PERDE_balkon_tul_2"
+   ],
+   "topla": [
+    "bas",
+    "son"
+   ],
+   "acik": true,
+   "olcek_acik": 0.248,
+   "etiket": {
+    "tr": "Perdeyi aç"
+   }
+  },
+  {
+   "kimlik": "perde_ebeveyn",
+   "tip": "perde",
+   "dugum": [
+    "PERDE_ebeveyn_tul_1",
+    "PERDE_ebeveyn_tul_2"
+   ],
+   "topla": [
+    "bas",
+    "son"
+   ],
+   "acik": true,
+   "olcek_acik": 0.203,
+   "etiket": {
+    "tr": "Perdeyi aç"
+   }
+  },
+  {
+   "kimlik": "perde_salon_guney",
+   "tip": "perde",
+   "dugum": [
+    "PERDE_salon_guney_tul_1"
+   ],
+   "topla": [
+    "bas"
+   ],
+   "acik": true,
+   "olcek_acik": 0.235,
+   "etiket": {
+    "tr": "Perdeyi aç"
+   }
+  },
+  {
+   "kimlik": "perde_salon_kuzey",
+   "tip": "perde",
+   "dugum": [
+    "PERDE_salon_kuzey_tul_1"
+   ],
+   "topla": [
+    "bas"
+   ],
+   "acik": false,
+   "olcek_acik": 0.184,
+   "etiket": {
+    "tr": "Perdeyi aç"
+   }
+  },
+  {
+   "kimlik": "perde_yatak",
+   "tip": "perde",
+   "dugum": [
+    "PERDE_yatak_tul_1",
+    "PERDE_yatak_tul_2"
+   ],
+   "topla": [
+    "bas",
+    "son"
+   ],
+   "acik": true,
+   "olcek_acik": 0.284,
+   "etiket": {
+    "tr": "Perdeyi aç"
+   }
+  }
+ ],
+ "pencereler": [
+  {
+   "ad": "ebeveyn",
+   "oda": "ebeveyn_yatak",
+   "kutu": [
+    0.45,
+    0.0,
+    3.15,
+    0.25
+   ],
+   "normal": [
+    0,
+    -1
+   ],
+   "merkez": [
+    1.8,
+    0.125,
+    1.325
+   ],
+   "en": 2.7,
+   "boy": 2.65,
+   "perde": [
+    [
+     0.27,
+     0.33
+    ],
+    [
+     3.36,
+     0.33
+    ]
+   ],
+   "perde_kimlik": "perde_ebeveyn",
+   "perde_acik": true,
+   "eksen": "x",
+   "kenar": [
+    0.45,
+    3.15
+   ],
+   "cam": 0.145,
+   "dusey": [
+    0.0,
+    2.65
+   ],
+   "kayitlar": [
+    2.14
+   ],
+   "balkon_kapisi": false
+  },
+  {
+   "ad": "yatak",
+   "oda": "yatak",
+   "kutu": [
+    3.92,
+    0.0,
+    6.2,
+    0.25
+   ],
+   "normal": [
+    0,
+    -1
+   ],
+   "merkez": [
+    5.06,
+    0.125,
+    1.325
+   ],
+   "en": 2.28,
+   "boy": 2.65,
+   "perde": [
+    [
+     3.52,
+     0.33
+    ],
+    [
+     6.53,
+     0.33
+    ]
+   ],
+   "perde_kimlik": "perde_yatak",
+   "perde_acik": true,
+   "eksen": "x",
+   "kenar": [
+    3.92,
+    6.2
+   ],
+   "cam": 0.145,
+   "dusey": [
+    0.0,
+    2.65
+   ],
+   "kayitlar": [
+    4.97
+   ],
+   "balkon_kapisi": false
+  },
+  {
+   "ad": "balkon",
+   "oda": "salon",
+   "kutu": [
+    6.97,
+    0.21,
+    9.82,
+    0.46
+   ],
+   "normal": [
+    0,
+    -1
+   ],
+   "merkez": [
+    8.395,
+    0.335,
+    1.325
+   ],
+   "en": 2.85,
+   "boy": 2.65,
+   "perde": [
+    [
+     6.69,
+     0.54
+    ],
+    [
+     10.3,
+     0.54
+    ]
+   ],
+   "perde_kimlik": "perde_balkon",
+   "perde_acik": true,
+   "eksen": "x",
+   "kenar": [
+    6.97,
+    9.82
+   ],
+   "cam": 0.355,
+   "dusey": [
+    0.0,
+    2.65
+   ],
+   "kayitlar": [
+    8.42
+   ],
+   "balkon_kapisi": true
+  },
+  {
+   "ad": "salon_guney",
+   "oda": "salon",
+   "kutu": [
+    10.61,
+    1.38,
+    10.86,
+    3.56
+   ],
+   "normal": [
+    1,
+    0
+   ],
+   "merkez": [
+    10.735,
+    2.47,
+    1.325
+   ],
+   "en": 2.18,
+   "boy": 2.65,
+   "perde": [
+    [
+     10.53,
+     0.66
+    ],
+    [
+     10.53,
+     3.64
+    ]
+   ],
+   "perde_kimlik": "perde_salon_guney",
+   "perde_acik": true,
+   "eksen": "y",
+   "kenar": [
+    1.38,
+    3.56
+   ],
+   "cam": 10.715,
+   "dusey": [
+    0.0,
+    2.65
+   ],
+   "kayitlar": [
+    2.54
+   ],
+   "balkon_kapisi": false,
+   "ana": true
+  },
+  {
+   "ad": "salon_kuzey",
+   "oda": "salon",
+   "kutu": [
+    10.61,
+    4.06,
+    10.86,
+    6.1
+   ],
+   "normal": [
+    1,
+    0
+   ],
+   "merkez": [
+    10.735,
+    5.08,
+    1.325
+   ],
+   "en": 2.04,
+   "boy": 2.65,
+   "perde": [
+    [
+     10.53,
+     3.66
+    ],
+    [
+     10.53,
+     6.16
+    ]
+   ],
+   "perde_kimlik": "perde_salon_kuzey",
+   "perde_acik": false,
+   "eksen": "y",
+   "kenar": [
+    4.06,
+    6.1
+   ],
+   "cam": 10.715,
+   "dusey": [
+    0.0,
+    2.65
+   ],
+   "kayitlar": [
+    5.33
+   ],
+   "balkon_kapisi": false
+  }
+ ],
+ "birim": "m",
+ "eksen": "x sağ, y yukarı (broşür), z yukarı; başlangıç dış kutunun sol-altı",
+ "boyut": [
+  10.86,
+  9.03
+ ],
+ "tavan": 2.8,
+ "tavan_alcak": 2.65,
+ "kapilar": [
+  {
+   "ad": "giris",
+   "oda": "giris_holu",
+   "dugum": "E_kapi_giris",
+   "kutu": [
+    5.25,
+    8.22,
+    6.25,
+    8.47
+   ],
+   "mentese": [
+    5.29,
+    8.22
+   ],
+   "kapali": 0,
+   "aci_acik": -88,
+   "en": 1.0,
+   "boy": 2.2
+  },
+  {
+   "ad": "ebeveyn_yatak",
+   "oda": "ebeveyn_yatak",
+   "dugum": "E_kapi_ebeveyn_yatak",
+   "kutu": [
+    2.96,
+    4.63,
+    3.08,
+    5.53
+   ],
+   "mentese": [
+    2.96,
+    5.49
+   ],
+   "kapali": -90,
+   "aci_acik": -88,
+   "en": 0.9,
+   "boy": 2.15
+  },
+  {
+   "ad": "yatak",
+   "oda": "yatak",
+   "dugum": "E_kapi_yatak",
+   "kutu": [
+    3.6,
+    4.38,
+    4.5,
+    4.5
+   ],
+   "mentese": [
+    3.64,
+    4.38
+   ],
+   "kapali": 0,
+   "aci_acik": -88,
+   "en": 0.9,
+   "boy": 2.15
+  },
+  {
+   "ad": "ebeveyn_banyo",
+   "oda": "ebeveyn_banyo",
+   "dugum": "E_kapi_ebeveyn_banyo",
+   "kutu": [
+    1.065,
+    5.66,
+    1.965,
+    5.78
+   ],
+   "mentese": [
+    1.925,
+    5.78
+   ],
+   "kapali": 180,
+   "aci_acik": -88,
+   "en": 0.9,
+   "boy": 2.15
+  },
+  {
+   "ad": "banyo",
+   "oda": "banyo",
+   "dugum": "E_kapi_banyo",
+   "kutu": [
+    3.29,
+    5.66,
+    4.19,
+    5.78
+   ],
+   "mentese": [
+    3.33,
+    5.78
+   ],
+   "kapali": 0,
+   "aci_acik": 88,
+   "en": 0.9,
+   "boy": 2.15
+  }
+ ],
+ "surmeler": [
+  {
+   "ad": "mutfak_sol",
+   "dugum": "E_kapi_mutfak_sol",
+   "y": 6.215,
+   "kapali": [
+    7.54,
+    8.56
+   ],
+   "acik_x": -0.87
+  },
+  {
+   "ad": "mutfak_sag",
+   "dugum": "E_kapi_mutfak_sag",
+   "y": 6.215,
+   "kapali": [
+    8.56,
+    9.58
+   ],
+   "acik_x": 0.98
+  },
+  {
+   "ad": "balkon",
+   "dugum": "E_kapi_balkon",
+   "y": 0.395,
+   "kapali": [
+    6.97,
+    8.42
+   ],
+   "acik_x": 1.29
+  }
+ ],
+ "giris": {
+  "pencere": "salon_guney",
+  "perde": "perde_salon_guney",
+  "kapali_perde": "perde_salon_kuzey",
+  "yon": "guney",
+  "gecis": [
+   10.715,
+   3.03,
+   1.55
+  ],
+  "normal": [
+   1,
+   0
+  ],
+  "konum": [
+   7.65,
+   1.2,
+   1.62
+  ],
+  "yaw": -0.45,
+  "egim": -0.05
+ },
+ "esyalar": [
+  {
+   "ad": "koltuk_L",
+   "tip": "koltuk",
+   "merkez": [
+    9.865,
+    2.65,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    2.28,
+    0.93,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sehpa",
+   "tip": "sehpa",
+   "merkez": [
+    8.4,
+    2.57,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    1.0,
+    1.0,
+    0.38
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "hali_salon",
+   "tip": "hali",
+   "merkez": [
+    8.785,
+    2.62,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    2.19,
+    2.66,
+    0.015
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "berjer",
+   "tip": "berjer",
+   "merkez": [
+    8.57,
+    1.28,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    0.86,
+    0.78,
+    0.82
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "yan_sehpa",
+   "tip": "yan_sehpa",
+   "merkez": [
+    9.4,
+    1.16,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.44,
+    0.44,
+    0.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "lambader",
+   "tip": "ayakli_lamba",
+   "merkez": [
+    9.77,
+    0.98,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    0.4,
+    0.62,
+    1.7
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_unitesi",
+   "tip": "tv_unitesi",
+   "merkez": [
+    6.86,
+    2.62,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.62,
+    0.38,
+    0.45
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv",
+   "tip": "tv",
+   "merkez": [
+    6.76,
+    2.62,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.45,
+    0.06,
+    0.83
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_duvari",
+   "tip": "tv_duvari",
+   "merkez": [
+    6.7,
+    2.62,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.88,
+    0.055,
+    2.64
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "yemek_masasi",
+   "tip": "yemek_masasi",
+   "merkez": [
+    9.15,
+    4.93,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    1.6,
+    0.86,
+    0.75
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_1",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    8.81,
+    5.5,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_2",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    9.51,
+    5.5,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_3",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    8.81,
+    4.36,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_4",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    9.51,
+    4.36,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_5",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    8.2,
+    4.93,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sandalye_6",
+   "tip": "yemek_sandalyesi",
+   "merkez": [
+    10.1,
+    4.93,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    0.48,
+    0.52,
+    0.8
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "sarkit_yemek",
+   "tip": "sarkit",
+   "merkez": [
+    9.15,
+    4.93,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    1.2,
+    0.25,
+    1.15
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "kitaplik",
+   "tip": "kitaplik",
+   "merkez": [
+    6.835,
+    4.03,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    0.88,
+    0.33,
+    2.5
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "bitki_salon",
+   "tip": "bitki_salon",
+   "merkez": [
+    7.02,
+    0.95,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.55,
+    0.55,
+    1.6
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "mutfak",
+   "tip": "mutfak_l",
+   "merkez": [
+    8.955,
+    7.52,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    3.31,
+    2.52,
+    0.9
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "buzdolabi",
+   "tip": "buzdolabi_sutunu",
+   "merkez": [
+    7.01,
+    7.055,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.58,
+    0.66,
+    2.36
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "yatak_ebeveyn",
+   "tip": "yatak_cift",
+   "merkez": [
+    1.38,
+    2.25,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.8,
+    2.26,
+    1.05
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "komodin_ebeveyn_1",
+   "tip": "komodin",
+   "merkez": [
+    0.49,
+    3.53,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    0.5,
+    0.46,
+    0.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "komodin_ebeveyn_2",
+   "tip": "komodin",
+   "merkez": [
+    0.49,
+    0.97,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    0.5,
+    0.46,
+    0.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "hali_ebeveyn",
+   "tip": "hali_oval",
+   "merkez": [
+    1.96,
+    2.29,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    2.3,
+    2.58,
+    0.015
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_unitesi_ebeveyn",
+   "tip": "tv_unitesi",
+   "merkez": [
+    3.23,
+    2.25,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    1.94,
+    0.3,
+    0.4
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_ebeveyn",
+   "tip": "tv",
+   "merkez": [
+    3.34,
+    2.25,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    1.1,
+    0.06,
+    0.64
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "gardirop_ebeveyn_bati",
+   "tip": "gardirop",
+   "merkez": [
+    0.55,
+    4.84,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.64,
+    0.6,
+    2.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "gardirop_ebeveyn_orta",
+   "tip": "gardirop",
+   "merkez": [
+    1.475,
+    4.33,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    1.19,
+    0.62,
+    2.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "yatak_oda",
+   "tip": "yatak_tek",
+   "merkez": [
+    5.42,
+    1.71,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    1.4,
+    2.26,
+    1.0
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "komodin_oda",
+   "tip": "komodin",
+   "merkez": [
+    6.31,
+    0.62,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    0.44,
+    0.46,
+    0.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "hali_oda",
+   "tip": "hali_oval",
+   "merkez": [
+    4.86,
+    1.73,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    1.85,
+    2.33,
+    0.015
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_unitesi_oda",
+   "tip": "tv_unitesi",
+   "merkez": [
+    3.65,
+    1.72,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.94,
+    0.3,
+    0.4
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "tv_oda",
+   "tip": "tv",
+   "merkez": [
+    3.54,
+    1.72,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.0,
+    0.06,
+    0.58
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "gardirop_oda",
+   "tip": "gardirop",
+   "merkez": [
+    5.63,
+    3.42,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    1.84,
+    0.62,
+    2.5
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "gardirop_koridor",
+   "tip": "gardirop",
+   "merkez": [
+    5.64,
+    4.17,
+    0.0
+   ],
+   "yon": 180,
+   "olcu": [
+    1.82,
+    0.62,
+    2.6
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "lavabo_ebeveyn",
+   "tip": "lavabo",
+   "merkez": [
+    0.55,
+    6.52,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.03,
+    0.6,
+    0.85
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "klozet_ebeveyn",
+   "tip": "klozet",
+   "merkez": [
+    1.4,
+    8.27,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.38,
+    0.58,
+    0.42
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "dolap_ebeveyn_banyo",
+   "tip": "banyo_dolabi",
+   "merkez": [
+    0.48,
+    8.12,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    0.45,
+    0.45,
+    2.1
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "dus_ebeveyn",
+   "tip": "dus",
+   "merkez": [
+    2.515,
+    6.39,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    1.22,
+    0.89,
+    2.1
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "ayna_ebeveyn",
+   "tip": "ayna",
+   "merkez": [
+    0.27,
+    6.52,
+    1.1
+   ],
+   "yon": 90,
+   "olcu": [
+    1.0,
+    0.03,
+    1.0
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "lavabo_banyo",
+   "tip": "lavabo",
+   "merkez": [
+    4.63,
+    6.42,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    1.03,
+    0.58,
+    0.85
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "klozet_banyo",
+   "tip": "klozet",
+   "merkez": [
+    3.63,
+    8.41,
+    0.0
+   ],
+   "yon": 0,
+   "olcu": [
+    0.38,
+    0.58,
+    0.42
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "camasir_makinesi",
+   "tip": "camasir_makinesi",
+   "merkez": [
+    4.56,
+    7.52,
+    0.0
+   ],
+   "yon": -90,
+   "olcu": [
+    0.7,
+    0.7,
+    0.85
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "dus_banyo",
+   "tip": "dus",
+   "merkez": [
+    2.635,
+    7.91,
+    0.0
+   ],
+   "yon": 90,
+   "olcu": [
+    1.58,
+    0.89,
+    2.1
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "ayna_banyo",
+   "tip": "ayna",
+   "merkez": [
+    4.9,
+    6.42,
+    1.1
+   ],
+   "yon": -90,
+   "olcu": [
+    1.0,
+    0.03,
+    1.0
+   ],
+   "kaynak": "oneri"
+  },
+  {
+   "ad": "balkon_masasi",
+   "tip": "balkon_masasi",
+   "merkez": [
+    9.965,
+    -0.36,
+    -0.02
+   ],
+   "yon": 0,
+   "olcu": [
+    0.44,
+    0.44,
+    0.62
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "balkon_sandalye_1",
+   "tip": "balkon_sandalye",
+   "merkez": [
+    9.45,
+    -0.34,
+    -0.02
+   ],
+   "yon": 0,
+   "olcu": [
+    0.56,
+    0.6,
+    0.78
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "balkon_sandalye_2",
+   "tip": "balkon_sandalye",
+   "merkez": [
+    10.47,
+    -0.34,
+    -0.02
+   ],
+   "yon": 0,
+   "olcu": [
+    0.56,
+    0.6,
+    0.78
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "balkon_bitki_1",
+   "tip": "balkon_bitki",
+   "merkez": [
+    7.26,
+    -0.79,
+    -0.02
+   ],
+   "yon": 0,
+   "olcu": [
+    0.32,
+    0.32,
+    0.7
+   ],
+   "kaynak": "brosur"
+  },
+  {
+   "ad": "balkon_bitki_2",
+   "tip": "balkon_bitki",
+   "merkez": [
+    10.54,
+    -0.79,
+    -0.02
+   ],
+   "yon": 0,
+   "olcu": [
+    0.32,
+    0.32,
+    0.7
+   ],
+   "kaynak": "brosur"
+  }
+ ],
+ "isik_sonda": [
+  8.0,
+  3.45,
+  1.5
+ ],
+ "esya_carpisma_dahil": true,
+ "olcum": {
+  "sure_sn": {
+   "doku_pisirme": 260.9,
+   "geometri_toplama": 3.4,
+   "gomulu_eleme": 2.8,
+   "uv1_acma_paketleme": 97.3,
+   "gorunurluk": 15.0,
+   "_ada": [
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 8108,
+     "dolu": 9026388
+    },
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 3666,
+     "dolu": 10497259
+    },
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 3863,
+     "dolu": 12655065
+    },
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 4251,
+     "dolu": 10736854
+    },
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 5659,
+     "dolu": 11450236
+    },
+    {
+     "cakisma": 0,
+     "tasma": 0,
+     "ada": 491,
+     "dolu": 12605811
+    }
+   ],
+   "ada_denetimi": 37.4,
+   "pisirme_maske_M": 115.3,
+   "pisirme_acik_A": 82.0,
+   "pisirme_acik_B": 90.5,
+   "pisirme_acik_C0": 14.3,
+   "pisirme_acik_C1": 3.9,
+   "pisirme_acik_C2": 3.9,
+   "pisirme_acik_C3": 0.0,
+   "pisirme_kapali_A": 322.4,
+   "pisirme_kapali_B": 360.1,
+   "pisirme_kapali_C0": 44.2,
+   "pisirme_kapali_C1": 16.5,
+   "pisirme_kapali_C2": 21.3,
+   "pisirme_kapali_C3": 4.7,
+   "kodlama": 51.2,
+   "glb": 3.2,
+   "toplam": 3353.9
+  },
+  "ucgen": 774994,
+  "cizim_cagrisi": 744,
+  "bayt": {
+   "glb": 38288056,
+   "glb_doku": 12859029,
+   "glb_geometri": 24473908,
+   "isik_haritalari": 6340632,
+   "toplam": 44628688
+  }
+ }
+}

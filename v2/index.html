@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>City's Residences · Pencereni seç (konsept)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+<script type="importmap">{"imports":{"three":"../lib/three.module.js","three/addons/":"../lib/jsm/"}}</script>
+</head>
+<body data-durum="yukleniyor">
+<div id="sahne"></div>
+
+<div class="golge" aria-hidden="true"></div>
+
+<header class="ust">
+  <div class="marka"><b>City's</b> Residences <span>İstanbul</span></div>
+  <div class="sag"><button type="button" class="yer" id="yer" aria-expanded="false" aria-controls="kart" aria-haspopup="dialog" hidden></button><button type="button" class="geri" id="yerleske" hidden><span aria-hidden="true">←</span> Yerleşke</button><button type="button" class="geri" id="geri" hidden>Dışarı çık</button><button type="button" class="geri" id="gec" hidden>Geç <span aria-hidden="true">→</span></button></div>
+</header>
+
+<section class="kart" id="kart" role="dialog" aria-label="Daire bilgisi ve kat seçimi" tabindex="-1" hidden>
+  <h2>2+1 C daire</h2>
+  <p>2 oda + 1 salon · C tipi plan</p>
+  <p>Net 83,19&nbsp;m² · Brüt 113,14&nbsp;m²</p>
+  <p id="kartYer"></p>
+  <div class="secim"><span id="kartBlokAd">Blok</span><div class="bloklar" id="kartBlok" role="group" aria-labelledby="kartBlokAd"></div></div>
+  <div class="secim"><span id="kartKatAd">Kat</span><div class="katlar" role="group" aria-labelledby="kartKatAd"><button type="button" id="katEksi" aria-label="Bir kat aşağı">−</button><output id="kartKat" aria-live="polite"></output><button type="button" id="katArti" aria-label="Bir kat yukarı">+</button></div></div>
+  <button type="button" class="gecis" id="katGec">Bu daireye geç</button>
+  <ul id="kartOda"></ul>
+  <small>Oda ölçüleri yaklaşıktır.</small>
+</section>
+
+<section class="davet" id="davet" inert>
+  <h1 id="davetBaslik">Bir pencere seç,<br>içeri gir</h1>
+  <p id="davetAlt">Sürükleyerek kulelerin çevresinde dön, <span class="fare">kaydırarak</span><span class="dokun">iki parmakla</span> yaklaş.</p>
+  <button type="button" class="gir" id="gir">Örnek daireye gir <span aria-hidden="true">→</span></button>
+</section>
+
+<div class="yukleme" id="yukleme">
+  <div class="cizgi"><i id="yuzde"></i></div>
+  <span id="yukyazi">Yerleşke hazırlanıyor</span>
+</div>
+
+<div class="gizli" id="duyuru" role="status"></div>
+<div class="perde" id="perde" aria-hidden="true"></div>
+
+<footer class="alt">Konsept çalışma, resmî proje sitesi değildir. Harita verisi © OpenStreetMap katkıda bulunanlar.</footer>
+
+<script type="module" src="ana.js"></script>
+</body>
+</html>
