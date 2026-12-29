@@ -93,8 +93,12 @@ function gokKur() {
 
 /* ================================================= yükleme ================================================= */
 async function indir(url, f) {
-  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); const n = +r.headers.get('content-length') || 0; if (!r.body || !n) return r.arrayBuffer();
-  const o = new Uint8Array(n); let k = 0; const rd = r.body.getReader(); for (;;) { const { done, value } = await rd.read(); if (done) break; o.set(value, k); k += value.length; f(k / n); } return o.buffer;
+  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); if (!r.body) return r.arrayBuffer();
+  // Sunucu gövdeyi sıkıştırarak yollarsa (GitHub Pages gibi) content-length sıkıştırılmış boydur, akıştan ise açılmış veri gelir:
+  // o boya güvenip yer ayırmak taşar. Parçalar toplanır, boy bilinmiyorsa ilerleme yumuşak bir eğriyle gösterilir.
+  const s = r.headers.get('content-encoding'), n = s && s !== 'identity' ? 0 : +r.headers.get('content-length') || 0, p = [], rd = r.body.getReader(); let k = 0;
+  for (;;) { const { done, value } = await rd.read(); if (done) break; p.push(value); k += value.length; f(n ? Math.min(1, k / n) : 1 - Math.exp(-k / 7e6)); }
+  const o = new Uint8Array(k); let i = 0; for (const v of p) { o.set(v, i); i += v.length; } return o.buffer;
 }
 // sıkı biçim (sürüm 2): u16 konum, "yüksek su" dizin farkları, aynı ağın yinelenen örnekleri tek parça; açılışta tam geometriye açılır
 const DIZI = { 1: Uint8Array, 2: Uint16Array, 4: Uint32Array };

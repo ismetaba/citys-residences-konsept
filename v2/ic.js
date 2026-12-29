@@ -284,7 +284,8 @@ async function kurIc({ sahne, kamera, renderer, kapsayici, veriYolu, matris = nu
   // GLB'nin görüntüleri ve ağları tek karede açılmasın: her biri sırasını bekler
   const glbOku = new GLTFLoader(); glbOku.pluginCallbacks.unshift((parser) => ({ name: 'CRV_SIRA', loadMesh: (i) => ara(6).then(() => parser.loadMesh(i)), loadTexture: (i) => ara(4).then(() => { const t = parser.json.textures[i]; return parser.loadTextureImage(i, t.extensions?.EXT_texture_webp?.source ?? t.source, parser.textureLoader); }) }));
   const [gltf, lm] = await Promise.all([
-    glbOku.loadAsync(yol + man.glb, (e) => { if (e.total) { glbPay = Math.min(1, e.loaded / e.total); bildir(); } }),
+    // sıkıştırarak yollayan sunucuda e.total sıkıştırılmış boydur, e.loaded ise açılmış bayt sayar: gerçek boy manifestten alınır
+    glbOku.loadAsync(yol + man.glb, (e) => { const tam = Math.max(e.total || 0, man.olcum?.bayt?.glb || 0); if (tam) { glbPay = Math.min(1, e.loaded / tam); bildir(); } }),
     Promise.all(haritalar.map(async (h) => { const [acik, kapali] = await Promise.all([lmDoku(h.acik), lmDoku(h.kapali)]); return { acik, kapali }; })),
   ]); await ara(0);
   const kod = man.isik?.kodlama ?? {}, kodAd = String(typeof kod === 'string' ? kod : kod.tur ?? kod.bicim ?? kod.tip ?? kod.ad ?? '').toLowerCase();
